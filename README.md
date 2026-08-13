@@ -22,7 +22,7 @@
 ### CSS
 ![image](https://user-images.githubusercontent.com/76655696/137299042-e72309c4-7c9e-4272-a1c3-ee7152a11cca.png)
 ### Django
-    
+![image](https://user-images.githubusercontent.com/76655696/137299255-3d75b0b5-3b5e-4b3e-9b3a-6e5a4c1a9b3a.png)
 ### Flask
 ![image](https://user-images.githubusercontent.com/76655696/137299468-cbcdb5c1-8c01-49c1-87c6-5f5c4f485a77.png)
 ### Github
